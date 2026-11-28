@@ -1,94 +1,196 @@
-# 🦁 Zoo Management System
+# 🦁 Zoo Management System (ZMS)
 
-A web-based Zoo Management System developed using PHP and MySQL to manage zoo operations and animal information.
+### An Online Zoo Safari & Management Platform
 
-## 📌 About the Project
+A web-based Zoo Management System developed using **PHP and MySQL** to support zoo administration, animal information management, and day-to-day zoo operations.
 
-The Zoo Management System (ZMS) is a web application designed to simplify zoo management. It provides an administration system for managing animal-related information through a web interface.
+---
 
-## ✨ Features
+## 📌 About The Project
 
-- Admin Login System
-- Animal Management
-- Web-based Administration
-- MySQL Database Integration
-- User-friendly Interface
+The Zoo Management System (ZMS) is designed to provide a centralized platform for managing important zoo activities. It aims to simplify administrative tasks, organize animal records, and improve the efficiency of zoo operations.
+
+The system focuses on animal information, enclosure management, expense tracking, and administrative operations through a user-friendly web interface.
+
+## ✨ Key Features
+
+- **Admin Authentication:** Secure administrative login.
+- **Animal Management:** Maintain animal profiles, identification, species, and related information.
+- **Enclosure Management:** Organize animal enclosure assignments and information.
+- **Expense Tracking:** Manage zoo-related expenses, including ticket costs.
+- **Administrative Dashboard:** Access the system through an organized administration interface.
+
+## 🎯 Project Objectives
+
+- Maintain organized animal records.
+- Track animal health, feeding schedules, breeding, and behavior.
+- Support timely medical care and routine health checks.
+- Improve zoo resource management.
+- Support better administrative decision-making.
+- Encourage efficient and organized zoo operations.
 
 ## 🛠️ Technologies Used
 
-- PHP
-- MySQL
-- HTML
-- CSS
-- JavaScript
-- Bootstrap
-- XAMPP
+| Technology | Purpose |
+|---|---|
+| PHP | Backend development |
+| MySQL | Database management |
+| HTML5 | Web page structure |
+| CSS3 | Styling and layout |
+| JavaScript | Frontend interactions |
+| Bootstrap | Responsive UI components |
+| XAMPP | Local development server |
+| phpMyAdmin | Database management |
 
 ## 📂 Project Structure
 
-- `admin/` – Administration section
-- `animals/` – Animal management section
-- `assets/` – Project assets
-- `classes/` – PHP classes
-- `database/` – Database files
-- `inc/` – Included PHP files
-- `plugins/` – Project plugins
-- `index.php` – Main entry point
+```text
+zoo-management-system/
+│
+├── admin/          # Admin panel
+├── animals/        # Animal management
+├── assets/         # CSS, JavaScript and images
+├── build/          # Build resources
+├── classes/        # PHP classes
+├── database/       # Database resources
+├── dist/           # Distribution files
+├── inc/            # Included files
+├── libs/           # Libraries
+├── plugins/        # Plugins
+├── uploads/        # Uploaded files
+│
+├── config.php
+├── initialize.php
+├── index.php
+├── home.php
+├── about.php
+├── contact.php
+└── README.md
+```
 
-## ⚙️ Installation Guide
+## ⚙️ Installation & Setup
 
-### Requirements
+Follow these steps to run the project locally.
 
-- XAMPP Server
-- PHP
-- MySQL
-- Web Browser
+### 1. Install XAMPP
 
-### Step 1: Clone the Repository
+Download and install XAMPP:
+
+https://www.apachefriends.org/
+
+### 2. Clone the Repository
+
+Open your terminal and run:
 
 ```bash
 git clone https://github.com/khollampushkar/zoo-management-system.git
 ```
 
-### Step 2: Move Project to XAMPP
+### 3. Move Project to XAMPP
 
-Copy the project folder into:
+Copy the downloaded project folder into:
 
-`C:\xampp\htdocs\zms`
+```text
+C:\xampp\htdocs\
+```
 
-### Step 3: Start XAMPP
+Make sure the folder name is:
 
-Start Apache and MySQL from XAMPP Control Panel.
+```text
+zms
+```
 
-### Step 4: Import Database
+### 4. Start XAMPP Services
 
-1. Open http://localhost/phpmyadmin/
-2. Create a database named `db_zms`.
+Open XAMPP Control Panel and start:
+
+- Apache
+- MySQL
+
+### 5. Create and Import the Database
+
+1. Open phpMyAdmin:
+
+   http://localhost/phpmyadmin/
+
+2. Create a database named:
+
+   `db_zms`
+
 3. Select the database.
-4. Click Import.
-5. Select `db_zms.sql` from the database folder.
-6. Click Go.
+4. Open the Import tab.
+5. Choose the project's `db_zms.sql` file.
+6. Click Import / Go.
 
-### Step 5: Configure Database
+### 6. Configure Database Connection
 
-Check `initialize.php` and configure your local database connection settings.
+Open the database configuration files, including `initialize.php`, and configure the connection settings for your local MySQL installation.
 
-### Step 6: Run the Project
+Typical XAMPP defaults:
+
+```php
+DB_SERVER = localhost
+DB_USERNAME = root
+DB_PASSWORD = 
+DB_NAME = db_zms
+```
+
+Adjust these values according to your local configuration.
+
+### 7. Run the Application
 
 Open your browser and visit:
 
 http://localhost/zms/
 
-## 🗄️ Database
+---
 
-Database name: `db_zms`
+## 🗄️ Database Information
 
-Database file: `db_zms.sql`
+**Database Name:** `db_zms`
 
-## 👨‍💻 Developer
+**Database Type:** MySQL
+
+**Database Management:** phpMyAdmin
+
+Import the supplied SQL file before running the application.
+
+## 📐 System Design
+
+The project presentation includes the following system design diagrams:
+
+- Entity Relationship (ER) Diagram
+- Class Diagram
+- Use Case Diagram
+- Activity Diagram
+- Sequence Diagram
+- Deployment Diagram
+
+These diagrams describe the system structure, interactions, and proposed workflows.
+
+## 🚀 Future Enhancements
+
+Potential improvements for the system include:
+
+- Advanced animal health monitoring.
+- Automated feeding and medical reminders.
+- Visitor ticket booking and management.
+- Staff scheduling and management.
+- Inventory and resource tracking.
+- Advanced reports and analytics.
+
+## 👨‍💻 Author
 
 **Pushkar Khollam**
 
+GitHub: https://github.com/khollampushkar
+
+---
+
 ## 📄 License
 
-This project is available for educational and learning purposes.
+This project is intended for educational and learning purposes.
+
+---
+
+⭐ If you find this project interesting, consider giving the repository a star!
